@@ -1,0 +1,10 @@
+Task 6 - Write and execute a query to retrieve the customer ID of customers who have borrowed more than one movie or series.
+
+SELECT customer_id FROM rented_movies GROUP BY customer_id HAVING Count(*) > 1;
+
+
+
+
+Task 6 - Write and execute a query to retrieve the titles and genres of all movies released after 2010.
+
+SELECT movie_name FROM Movies_and_series WHERE release_date > '2010-01-01';

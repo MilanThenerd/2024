@@ -1,0 +1,25 @@
+Task 7: Database dump
+
+IMPORT (Instructions)
+
+1) place the u04948123_blockbuster.sql file in your mariadb bin folder
+
+2) open up terminal or cmd and in your terminal or cmd navigate to the bin folder
+
+3) login into maria db with the following command
+
+mysql -u root -p 
+
+4) insert your password
+
+5) create the database  u04948123_blockbuster with mariadb
+
+6) exit mariadb
+
+7) now import the database with the following command
+
+8) mysql -u root -p u04948123_blockbuster < u04948123_blockbuster.sql
+
+9) insert your password
+
+10) now your database would be imported successfully
